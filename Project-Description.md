@@ -1,1 +1,1 @@
-a.	This application will allow users to create flashcards with spelling words before the quiz begins. This application will speak each word, and the user will input the correct spelling. It will keep track of the correct and incorrect answers, giving feedback and scores to the users.
+This application will allow users to create flashcards with spelling words before the quiz begins. This application will speak each word, and the user will input the correct spelling. It will keep track of the correct and incorrect answers, giving feedback and scores to the users.
