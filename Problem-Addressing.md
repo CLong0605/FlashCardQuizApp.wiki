@@ -1,0 +1,1 @@
+The application addresses the need for students to practice and improve their spelling skills in a fun and interactive way. It helps users create a custom word list and quiz themselves. 
